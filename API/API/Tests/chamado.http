@@ -1,0 +1,46 @@
+@baseUrl = http://localhost:5000/
+@chamadoID = 1
+
+### Verifica se a API está no ar
+GET {{baseUrl}}
+
+### Listar todos os chamados
+GET {{baseUrl}}/api/chamado/listar
+
+### Cadastrar um novo chamado
+POST {{baseUrl}}/api/chamado/cadastrar
+Content-Type: application/json
+
+{
+    "descricao": "Trocar memórias"
+}
+
+### Listar chamados
+GET {{baseUrl}}/api/chamado/listar
+
+### Listar chamados em aberto
+GET {{baseUrl}}/api/chamado/naoresolvidos
+
+### Listar chamados resolvidos
+GET {{baseUrl}}/api/chamado/resolvidos
+
+### Busca um chamado pelo ID
+GET {{baseUrl}}/api/livro/buscar/{{chamadoID}}
+
+### Cadastra um chamado
+POST {{baseUrl}}/api/livro/cadastrar
+Content-Type: application/json
+
+{
+  "status": "Fechado",
+  "descricao": "Cadastro de impressora no computador"
+}
+
+### Altera o status do chamado
+PATCH  {{baseUrl}}/api/chamdo/alterar/{{chamadoID}}
+Content-Type: application/json
+
+{
+  "status": "Em atendimento"
+}
+
