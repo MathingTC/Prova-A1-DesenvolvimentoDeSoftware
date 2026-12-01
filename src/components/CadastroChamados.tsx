@@ -51,4 +51,4 @@ function CadastroChamados(){
     );
 }
 
-export default cadastroChamados;
+export default CadastroChamados;
