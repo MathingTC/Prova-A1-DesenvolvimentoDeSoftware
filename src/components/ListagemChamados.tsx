@@ -40,7 +40,7 @@ function ListagemChamados(){
                             <td>{chamado.status}</td>
                             <td>{chamado.criadoEm}</td>
                             <td>
-                                <Link to={`/livro/alterar/${chamado.id}`}>Alterar</Link>
+                                <Link to={`/chamado/alterar/${chamado.id}`}>Alterar</Link>
                             </td>
                         </tr>
                     ))}
