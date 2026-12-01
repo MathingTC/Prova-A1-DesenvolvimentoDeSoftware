@@ -1,6 +1,6 @@
 import axios from "axios";
 import { useEffect, useState } from "react";
-import { Chamado } from "../../models/Chamado";
+import { Chamado } from "../models/Chamado";
 import { Link } from "react-router-dom";
 
 function ListagemChamados(){
@@ -50,3 +50,5 @@ function ListagemChamados(){
 
     );
 }
+
+export default ListagemChamados;
